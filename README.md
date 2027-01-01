@@ -6,7 +6,7 @@ streaming replies, tool activity, stop — for as long as Hermes desktop is
 running. No rescan, no cloud relay: the sidecar binds your Tailscale interface
 and nothing else.
 
-![author](https://img.shields.io/badge/author-Tuan%20Dev-blue) ![status](https://img.shields.io/badge/hermes-plugin-purple) ![version](https://img.shields.io/badge/version-0.4.2-green) ![security scan](https://img.shields.io/badge/plugin%20scan-safe-brightgreen) ![tests](https://github.com/tuancookiez-hub/hermes-qr-remote-plugin/actions/workflows/tests.yml/badge.svg)
+[![license](https://img.shields.io/github/license/tuancookiez-hub/hermes-qr-remote-plugin)](LICENSE) [![language](https://img.shields.io/github/languages/top/tuancookiez-hub/hermes-qr-remote-plugin)](https://github.com/tuancookiez-hub/hermes-qr-remote-plugin) [![Hermes plugin](https://img.shields.io/badge/Hermes-plugin-8B5CF6)](https://github.com/tuancookiez-hub/hermes-qr-remote-plugin#install) [![release](https://img.shields.io/github/v/release/tuancookiez-hub/hermes-qr-remote-plugin)](https://github.com/tuancookiez-hub/hermes-qr-remote-plugin/releases/latest) [![last commit](https://img.shields.io/github/last-commit/tuancookiez-hub/hermes-qr-remote-plugin/main)](https://github.com/tuancookiez-hub/hermes-qr-remote-plugin/commits/main) [![tests](https://img.shields.io/github/actions/workflow/status/tuancookiez-hub/hermes-qr-remote-plugin/tests.yml?branch=main)](https://github.com/tuancookiez-hub/hermes-qr-remote-plugin/actions/workflows/tests.yml)
 
 **Author:** Tuan Dev · [github.com/tuancookiez-hub](https://github.com/tuancookiez-hub)
 
